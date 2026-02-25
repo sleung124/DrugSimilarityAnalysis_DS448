@@ -48,7 +48,7 @@ The worksheet auto-installs missing packages.
 5. Compute finite RBO for ranked list similarity:
 
 $$
-	ext{RBO}=(1-p)\sum_{d=1}^{k} p^{d-1}A_d
+	{RBO}=(1-p)\sum_{d=1}^{k} p^{d-1}A_d
 $$
 
 Where:
