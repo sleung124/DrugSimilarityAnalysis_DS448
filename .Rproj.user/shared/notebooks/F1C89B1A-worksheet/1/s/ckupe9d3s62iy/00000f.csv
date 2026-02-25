@@ -1,7 +1,0 @@
-"0","# calculate overlap of just drug name
-sum(gse1560$Drug.Name%in%gse363$Drug.Name)/length(gse1560$Drug.Name)
-"
-"1","[1]"
-"1"," 0.04"
-"1","
-"
