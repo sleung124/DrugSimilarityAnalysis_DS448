@@ -1,0 +1,7 @@
+"0","# calculate RBO for gse1560 and gse363
+finite_rbo(gse1560$Drug.Name, gse363$Drug.Name)
+"
+"1","[1]"
+"1"," 0.000937597"
+"1","
+"

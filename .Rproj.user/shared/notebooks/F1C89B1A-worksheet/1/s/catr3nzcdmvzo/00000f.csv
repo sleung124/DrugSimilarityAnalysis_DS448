@@ -1,0 +1,7 @@
+"0","# calculate overlap of drug name + cell line combined
+sum(gse1560_drugnames%in%gse363_drugnames)/length(gse1560_drugnames)
+"
+"1","[1]"
+"1"," 0"
+"1","
+"

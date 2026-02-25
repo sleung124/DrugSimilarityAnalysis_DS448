@@ -1,0 +1,51 @@
+Ranking,Drug Name,Cell Line,Dosage,Time
+1,G3420,PHH,10.0um,24.0h
+2,Emetine Dihydrochloride Hydrate (74),PC3,0.63um,24.0h
+3,TPCA-1,MDST8,10.0um,6.0h
+4,HG-6-64-01,PC3,0.12um,24h
+5,BRD-A62809825,NCIH596,10.0um,6.0h
+6,azacitidine,A549,1.11um,24h
+7,Emetine Dihydrochloride Hydrate (74),A549,0.63um,24.0h
+8,BRD-K16444452,HEPG2,10.0um,6.0h
+9,7811943,PC3,10.0um,24.0h
+10,R2146,PC3,10.0um,24.0h
+11,EI-346,PC3,10.0um,24.0h
+12,BETAMETHASONE,A375,10.0um,6.0h
+13,BRD-K96704648,VCAP,10.0um,6.0h
+14,Y-39983,HME1,10um,24h
+15,BRD-K03736784,VCAP,10.0um,6.0h
+16,vorinostat,CL34,11.1um,6.0h
+17,A443654,HT29,0.37um,24h
+18,BRD-K74761218,VCAP,10.0um,6.0h
+19,BO2 (inhibits RAD51),SNUC4,40.0um,6.0h
+20,BRD-K73319509,VCAP,40.0um,24.0h
+21,ALW-II-38-3,HA1E,10um,24h
+22,Emetine Dihydrochloride Hydrate (74),MCF7,0.63um,24.0h
+23,"L-690,330",PC3,10.0um,24.0h
+24,QL-XII-47,HS578T,1.11um,3h
+25,6-diazo-5-oxo-l-norleucine,HEPG2,40.0um,6.0h
+26,QL-XII-47,BT20,0.12um,3h
+27,3203,PHH,10.0um,24.0h
+28,Emetine Dihydrochloride Hydrate (74),HA1E,0.63um,24.0h
+29,R3904,PHH,10.0um,24.0h
+30,BIBR1532,HA1E,80.0um,24.0h
+31,niguldipine hydrochloride,JHUEM2,10.0um,6.0h
+32,BRD-K74777906,A375,10.0um,6.0h
+33,A-275,PC3,10.0um,24.0h
+34,5838989,PHH,10.0um,24.0h
+35,BYL719,PC3,1.11um,24h
+36,CYT387,BT20,0.04um,3h
+37,BRD-K96799727,HEPG2,10.0um,6.0h
+38,Y-27632,A549,10um,24h
+39,IMD 0354,H1299,10.0um,6.0h
+40,OSSK_647368,VCAP,10.0um,6.0h
+41,Src Kinase Inhibitor II,HA1E,10.0um,24.0h
+42,rondual-kinase-inhibitor,HA1E,3.33um,24h
+43,BRD-K57480017,HT29,10.0um,24.0h
+44,TMS,PC3,10.0um,24.0h
+45,dabrafenib,MCF7,0.12um,24h
+46,Sertindole,PC3,10.0um,6.0h
+47,GR-206,MCF7,10.0um,6.0h
+48,BRD-A24054354,A549,10.0um,24.0h
+49,amuvatinib,HA1E,3.33um,24h
+50,B675700.cdx,SNGM,0.04um,6.0h
